@@ -62,4 +62,12 @@ This is a list of papers and tools related to Bayesian Neural Networks (BNN). I 
 > > * [A Hierarchical Variational Neural Uncertainty Model for Stochastic Video Prediction](https://arxiv.org/abs/2110.03446)
 > > * [Introspective Failure Prediction for Autonomous Driving Using Late Fusion of State and Camera Information](https://ieeexplore.ieee.org/document/9310689)
 > > * [Probabilistic Representations for Video Contrastive Learning](https://arxiv.org/abs/2204.03946)
-
+                  
+> * Classification
+> > * [Robust Person Re-identification by Modelling Feature](https://openaccess.thecvf.com/content_ICCV_2019/papers/Yu_Robust_Person_Re-Identification_by_Modelling_Feature_Uncertainty_ICCV_2019_paper.pdf)
+> > * [Probabilistic Face Embeddings](https://arxiv.org/abs/1904.09658)
+> > * [Striking the Right Balance with Uncertainty](https://arxiv.org/abs/1901.07590)
+> > * [A Comprehensive guide to Bayesian Convolutional Neural Network with Variational Inference](https://arxiv.org/abs/1901.02731v1)
+> > * [Adversarial Phenomenon in the Eyes of Bayesian Deep Learning](https://arxiv.org/abs/1711.08244)
+> > * [BayesCap: A Bayesian Approach to Brain Tumor Classification Using Capsule Networks](https://ieeexplore.ieee.org/document/9244599)
+> > * [Quantifying Uncertainty in Deep Learning Approaches to Radio Galaxy Classification](https://arxiv.org/abs/2201.01203)
